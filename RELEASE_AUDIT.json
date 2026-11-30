@@ -1,0 +1,75 @@
+{
+  "files": 81,
+  "bytes": 585952,
+  "syntax_errors": [],
+  "remaining_private_paths": [],
+  "copied_assets": [],
+  "original_modified": false,
+  "runtime_validation": "Help/import smoke tests only; full training/inference requires external assets.",
+  "entrypoint_help_checks": [
+    {
+      "entry": "train_KEMoGen_old.py",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "entry": "infer_audio_emotion_panto_ket.py",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "entry": "test_old_full_panto_centroid_ket.py",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "entry": "inference/infer_audio_with_ket_text.py",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "entry": "inference/visible_npz_folder.py",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "entry": "all_speaker/train.py",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "entry": "all_speaker/infer.py",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "entry": "all_speaker/evaluate.py",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "entry": "all_speaker/train_emotion_classifier.py",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "entry": "test_ket_inference_pipeline/evaluate_npz_folder.py",
+      "ok": true,
+      "error": ""
+    },
+    {
+      "entry": "test_ket_inference_pipeline/sem_metric.py",
+      "ok": true,
+      "error": ""
+    }
+  ],
+  "missing_local_modules": [],
+  "release_adjustments": [
+    "Portable paths and local evaluation imports",
+    "Lazy licensed SMPL-X loading",
+    "Correct model module/class names in ablation configs",
+    "Removed stale/experimental launchers"
+  ],
+  "metadata_generator": "datasets/prepare_metadata.py (--help passed)",
+  "asset_files": []
+}

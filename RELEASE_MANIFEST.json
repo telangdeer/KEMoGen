@@ -1,0 +1,347 @@
+[
+  {
+    "file": "all_speaker/__init__.py",
+    "source_sha256": "2e6e7ff40ebc9d1397eb0a3eb49cc779dc15029b48e9fb788d3508ad3610b16b",
+    "release_sha256": "2e6e7ff40ebc9d1397eb0a3eb49cc779dc15029b48e9fb788d3508ad3610b16b"
+  },
+  {
+    "file": "all_speaker/build_train_only_ket.py",
+    "source_sha256": "036e67ff8db4c6b571c0a79fd4a1b0a62d4e619b81005ad498a64e48d04fa689",
+    "release_sha256": "c499ab061ca407ad43cb8855d134aa83ef3e6c56eda50d3d20ea03400fad2c20"
+  },
+  {
+    "file": "all_speaker/config.yaml",
+    "source_sha256": "b596cb657d6ab1896cba8d69b4cda49f32cb8368aeee2f49bbc4793157e59f49",
+    "release_sha256": "cc50dec95f86ad31740effde467b82592c9fa8fd37156c714be8d29b49864416"
+  },
+  {
+    "file": "all_speaker/dataset.py",
+    "source_sha256": "031aa3fd77a1d038ad03c487ebfe4c2aba91595f2b51fc2fd0a496ff06b369bb",
+    "release_sha256": "031aa3fd77a1d038ad03c487ebfe4c2aba91595f2b51fc2fd0a496ff06b369bb"
+  },
+  {
+    "file": "all_speaker/emotion_classifier_config.yaml",
+    "source_sha256": "dcb777b202b46ad137b52fcb0dcba672d5dab5482593ce362eae00498ade0862",
+    "release_sha256": "f6a958363a1b4293eab3e853e962c902bc4abec53cc69ffa75a61c87625501c6"
+  },
+  {
+    "file": "all_speaker/emotion_classifier_dataset.py",
+    "source_sha256": "497aebade3d83edf422990701d7b79f17b85fec155c5e035577582b07aa8c778",
+    "release_sha256": "497aebade3d83edf422990701d7b79f17b85fec155c5e035577582b07aa8c778"
+  },
+  {
+    "file": "all_speaker/evaluate.py",
+    "source_sha256": "dca03a322054cd2ebacb3844a8e27b15f65d696a6aff6a254359a0770567b4b9",
+    "release_sha256": "82bde4a4b70e9b525d514632f0a9f96528a6daa11b866ee6658f331aaab8f523"
+  },
+  {
+    "file": "all_speaker/infer.py",
+    "source_sha256": "5d495e00e7a97428a46a8e9235fe01c64b1f0a2e8b17fd5ed6053cbebaf1d480",
+    "release_sha256": "5d495e00e7a97428a46a8e9235fe01c64b1f0a2e8b17fd5ed6053cbebaf1d480"
+  },
+  {
+    "file": "all_speaker/infer_audio_with_ket_text.py",
+    "source_sha256": "4d5722b55ed36295efe9b21d7600f1bbbd918b508bf8db3081410a04aa7fb7a9",
+    "release_sha256": "033084a7bfdeef3df4d56c5de725c20325dbe302ee52a4ba0f06395a56d1ba45"
+  },
+  {
+    "file": "all_speaker/prepare.sh",
+    "source_sha256": "240d3f85be47de5703227d44a7aa72162483aae4eaeeb6b6359dcd2f59d8e76e",
+    "release_sha256": "314944cc9f61a8bd6f99ad871d9dac17ae54cd706ef8f118dd84e0df3a53c5cd"
+  },
+  {
+    "file": "all_speaker/run_audio_with_ket_text.sh",
+    "source_sha256": "142f7fd578d60b74617bf84b7822e0f5f84dfaba49164d2187f1110eabe136e4",
+    "release_sha256": "170821e7e03116d4dc20646d9ff5d70243476485d23b9e4777dcf9981ed9f910"
+  },
+  {
+    "file": "all_speaker/run_test_with_metrics.sh",
+    "source_sha256": "3156eee091153c7acf38aa5249cdee0fcdbe859100c0179686506b3de6d46e21",
+    "release_sha256": "450478ef8512f105bf94dd342427ee2d35e92afba894f738ec0ebb34753bc341"
+  },
+  {
+    "file": "all_speaker/train.py",
+    "source_sha256": "78e16d2f055aa59c77a6aa407474d414873422112e90d5cb6eb716564ca74cc3",
+    "release_sha256": "e791ed97b66d3fef27e442d12b3318494e21c2379ac8a986eb77af2e89d4cf23"
+  },
+  {
+    "file": "all_speaker/train.sh",
+    "source_sha256": "629ef17f1c4fdb9528340509809741232acbbce550712dd19b96bd0b98f1c500",
+    "release_sha256": "69d47dd048d9f5aa6597f35d52c489ddee85f86dcecf77c3ae740670552fdb34"
+  },
+  {
+    "file": "all_speaker/train_emotion_classifier.py",
+    "source_sha256": "612f710174113c9e2a836295fc8feddc7cf12211f43f6aa86c657314a9579fca",
+    "release_sha256": "612f710174113c9e2a836295fc8feddc7cf12211f43f6aa86c657314a9579fca"
+  },
+  {
+    "file": "all_speaker/train_emotion_classifier.sh",
+    "source_sha256": "5d3895e3821c84b3063af6cae0a99837a1163330b5b1cc46f69990ce68901774",
+    "release_sha256": "40d2e6c519bffc9e00294629683e9d85728702c76ed2670a36e303de8fc322ce"
+  },
+  {
+    "file": "configs/old_ablations/KEMoGen_old_full.yaml",
+    "source_sha256": "0fe57840e60b212415861cddfb09f9d59f3006c56809c17b181bc0f6ce964687",
+    "release_sha256": "edd4d0a7b6c253d7f3c5fb725909c3c85f66fba3369a190a5dba5cfe4f9a92c9"
+  },
+  {
+    "file": "configs/old_ablations/KEMoGen_old_null.yaml",
+    "source_sha256": "c00a88a1409bf9a5bac9e92ad4a88f41d5b65daec3145f5f922e1a39b4ff131b",
+    "release_sha256": "a7b7bf9ac34daeb07c82939a09920bbae8db7562e0560f97acc14daef9bc9cf6"
+  },
+  {
+    "file": "configs/old_ablations/KEMoGen_old_only_dual_audio.yaml",
+    "source_sha256": "e2f6e3a6dbb563e9078c13f663a4dede563b4875d1c751f9794ccbc6dc07b36c",
+    "release_sha256": "a43772243719da160c020028399a08a3afc43c045c8414b91e2e543baeb2fdef"
+  },
+  {
+    "file": "configs/old_ablations/KEMoGen_old_wo_dual_audio.yaml",
+    "source_sha256": "d06c69dbfbbcbdcdb7646afa3f08421ceb8b73454e26bee77b124c2975675ed6",
+    "release_sha256": "936e9cd7ca1c0a8a3b3afcec8ed9b68b2d899c322cc501d5cee530fd144877ec"
+  },
+  {
+    "file": "configs/old_ablations/KEMoGen_old_wo_gem.yaml",
+    "source_sha256": "178e1063afc6e639fbaddbbeb51168935826c2e139261927adee870c6ec34a44",
+    "release_sha256": "06912a9712c7ce8e41132a08ae4f99f529e5ff2d2b640121b930903f1b2827bc"
+  },
+  {
+    "file": "configs/old_ablations/KEMoGen_old_wo_ket.yaml",
+    "source_sha256": "4c453db27aaa90700a460253ac0f14b32acc35d3cee97247259509277c67494a",
+    "release_sha256": "75a265adf58b79149e5bd14b52ea6d2cf499a3b64b31e369d8282bb1d4c57a4b"
+  },
+  {
+    "file": "configs/old_ablations/KEMoGen_old_wo_lea.yaml",
+    "source_sha256": "a5c18216cbcff85434cf8f434c5c9267c7d18cd2033cdc3a61d5a4c290904907",
+    "release_sha256": "1186f36ccd83fec97290ee22568b32aada91defd61db9f12541dae2ac743fe3f"
+  },
+  {
+    "file": "datasets/0foot_contact.py",
+    "source_sha256": "378bb68bca23b06b2b818948cf075a55bab85dbf88d7ac22cdf3da20a122e53d",
+    "release_sha256": "378bb68bca23b06b2b818948cf075a55bab85dbf88d7ac22cdf3da20a122e53d"
+  },
+  {
+    "file": "datasets/0process_testdata.py",
+    "source_sha256": "cb56e1f04b0c4a3ab34202ff9e4bb3d437dca8b7ddecbfad4860452c00718449",
+    "release_sha256": "cb56e1f04b0c4a3ab34202ff9e4bb3d437dca8b7ddecbfad4860452c00718449"
+  },
+  {
+    "file": "datasets/1_builid_text_dataset_all.py",
+    "source_sha256": "9866f934a606cb088d26146b11aaff05297985bac79e1565c2845389dadb2be6",
+    "release_sha256": "9866f934a606cb088d26146b11aaff05297985bac79e1565c2845389dadb2be6"
+  },
+  {
+    "file": "datasets/2_get_ket_emotion_motion_llm.py",
+    "source_sha256": "152b74c842ba3aae19f00a2ba786b3e359cff2aeda56142994f312fbacaa7407",
+    "release_sha256": "152b74c842ba3aae19f00a2ba786b3e359cff2aeda56142994f312fbacaa7407"
+  },
+  {
+    "file": "datasets/3_clip_ket_and_visualize.py",
+    "source_sha256": "881270040c74c05aad1d69bb02fcfec8a5a42cbc80d4331916ccc239d678a3e7",
+    "release_sha256": "881270040c74c05aad1d69bb02fcfec8a5a42cbc80d4331916ccc239d678a3e7"
+  },
+  {
+    "file": "datasets/beat2.py",
+    "source_sha256": "8e322f52f1a1a3d6206a1805f1eece6a25df65dd3500b13d963f9bc04e02ca26",
+    "release_sha256": "96a51d1f00de3515c8336fa644378d50475416c88ea33ef18cbf0f17075f0a86"
+  },
+  {
+    "file": "datasets/compute_body_stats.py",
+    "source_sha256": "a8c0581ff42c7123f632ee53a04a399715bd1c8f722dd901ac5775298325b2c8",
+    "release_sha256": "499605602e8d037b0936ed74871d14f066b3e3de8799e45fcade5121b7f7733f"
+  },
+  {
+    "file": "datasets/compute_expression_stats.py",
+    "source_sha256": "ee8faba14544bf6b405f76dcb55001ba614628709730993d3769631e7617ecbe",
+    "release_sha256": "ee8faba14544bf6b405f76dcb55001ba614628709730993d3769631e7617ecbe"
+  },
+  {
+    "file": "evaltools/__init__.py",
+    "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "release_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "file": "evaltools/decoders.py",
+    "source_sha256": "a9fa1b812a0a45a3e48a8f8773b0359d385021db2f613f4aa8341a3310edb5c9",
+    "release_sha256": "a9fa1b812a0a45a3e48a8f8773b0359d385021db2f613f4aa8341a3310edb5c9"
+  },
+  {
+    "file": "evaltools/kemogen_semantic_metric.py",
+    "source_sha256": "b9d205e1ce7c9ada05570b7e281275248db90c5588d900a2c728153faa57257b",
+    "release_sha256": "f7868c565fe3def238d136cd0be74901f2db91d130ef616fb88de0d1b4049163"
+  },
+  {
+    "file": "evaltools/mertic.py",
+    "source_sha256": "aa1d08ee5eafaf46ae85cbdffbfbbb159b16c330a92eb7ec80b4e8681dd5279e",
+    "release_sha256": "aa1d08ee5eafaf46ae85cbdffbfbbb159b16c330a92eb7ec80b4e8681dd5279e"
+  },
+  {
+    "file": "evaltools/motion_encoder.py",
+    "source_sha256": "6167737158f74b810269bb0d83478acf533c69739437ac8a3ec94b08ddfa152a",
+    "release_sha256": "6167737158f74b810269bb0d83478acf533c69739437ac8a3ec94b08ddfa152a"
+  },
+  {
+    "file": "evaltools/skeleton.py",
+    "source_sha256": "546b1fd1c29cc313206fb831645100f24d638530c6c8d5acf37a8c3c9a6d12ea",
+    "release_sha256": "546b1fd1c29cc313206fb831645100f24d638530c6c8d5acf37a8c3c9a6d12ea"
+  },
+  {
+    "file": "evaltools/skeleton_DME.py",
+    "source_sha256": "ed62dd3f10dab25a17332b60c4502d9ed06a93a93f9be13870f1ba4f9b2bbff0",
+    "release_sha256": "ed62dd3f10dab25a17332b60c4502d9ed06a93a93f9be13870f1ba4f9b2bbff0"
+  },
+  {
+    "file": "infer_audio_emotion_panto_ket.py",
+    "source_sha256": "c54308281c0219638f77a5687b8642cec6d30286550d652200bf9f52f6146be3",
+    "release_sha256": "c54308281c0219638f77a5687b8642cec6d30286550d652200bf9f52f6146be3"
+  },
+  {
+    "file": "inference/encode_ket_text_clip.py",
+    "source_sha256": "8f9c1e2ddef5296468255af32bb7cfc4ec41049ab18cc16d25ca821f5aa580da",
+    "release_sha256": "8f9c1e2ddef5296468255af32bb7cfc4ec41049ab18cc16d25ca821f5aa580da"
+  },
+  {
+    "file": "inference/infer_audio_with_ket_text.py",
+    "source_sha256": "9e3d7d740aa2f3ed513a7dc120068d3a6793583f3f0927bdf3a7abfdf1801473",
+    "release_sha256": "d6178a8753de40ac1fd75e217c8e14b71d144b37968344a9209ad068a077737d"
+  },
+  {
+    "file": "inference/kemogen_window_infer_eval.py",
+    "source_sha256": "234bbabd2c1da3e70db795dc812d50f3c4cb4280c8f3d2264ec2e4aac865ca31",
+    "release_sha256": "d44832c9b219200ac4ab3e4ae5fa639fe78dafbed023fddb75e5c74db9079f4c"
+  },
+  {
+    "file": "inference/render_face_npz.py",
+    "source_sha256": "925808a78907cf1fe69789832f192369fe81b565445c1d58191763a73beb3ab3",
+    "release_sha256": "925808a78907cf1fe69789832f192369fe81b565445c1d58191763a73beb3ab3"
+  },
+  {
+    "file": "inference/run_audio_with_ket_text.sh",
+    "source_sha256": "ea2449d8ce5fed1084cc5873d5e6a3625a7be7d1b32443af00fc44c43553a119",
+    "release_sha256": "dfadec47f5c2dc570944041fbf1f29f8d3c4ebe5946977614eba896997f635a2"
+  },
+  {
+    "file": "inference/run_render_face_npz.sh",
+    "source_sha256": "871525b5959bd679efcc3c5c617546da955d706232764e9a7c8fa6fad47faaf8",
+    "release_sha256": "61268dec775cf41e085c9a4af22d0b8a96140c97320e6d22ffb622c2e5f8a65d"
+  },
+  {
+    "file": "inference/visible_npz_folder.py",
+    "source_sha256": "3a6c603819312b6bed4a25f4922e4ccd42ee9a19067a955645fe700931f56e31",
+    "release_sha256": "3a6c603819312b6bed4a25f4922e4ccd42ee9a19067a955645fe700931f56e31"
+  },
+  {
+    "file": "models/KEMoGen_old.py",
+    "source_sha256": "70fc43563401363a5cc711762013598e006070bf649b8799ba8916f6385d0404",
+    "release_sha256": "70fc43563401363a5cc711762013598e006070bf649b8799ba8916f6385d0404"
+  },
+  {
+    "file": "models/MotionEmotionClassifier.py",
+    "source_sha256": "83e0f2e204e5723ea3ad3da9cc2e2eaef8b680043266b6876337f738a61a14d4",
+    "release_sha256": "83e0f2e204e5723ea3ad3da9cc2e2eaef8b680043266b6876337f738a61a14d4"
+  },
+  {
+    "file": "run_infer_audio_emotion_panto_ket.sh",
+    "source_sha256": "1cb0611de5075662069276e0c26b109909299b5ffdf468a6004b6dd271abf2ca",
+    "release_sha256": "ff3832396cb3149527870d8b8282998781a1f3d7646adaef1fedabf18c16ce24"
+  },
+  {
+    "file": "run_test_old_panto_centroid_ket_with_metrics.sh",
+    "source_sha256": "b72df9b7ce042b3fac18fd9adcf5755fbc9777c512543652a9690e7eb30207e5",
+    "release_sha256": "8e419661846b5e79ae907e87a6062f250c2e79433e53f212131a44d97d8eadfb"
+  },
+  {
+    "file": "test_ket_inference_pipeline/evaluate_npz_folder.py",
+    "source_sha256": "232589e9fb1dd4f266a6f7d82da478a4fcd9335869d9b31e7470a229802d50ad",
+    "release_sha256": "c61f9b48d32544a4a19343b7c49ed95bc79b43d363ed51ecd4d30df33f9e0b91"
+  },
+  {
+    "file": "test_ket_inference_pipeline/sem_metric.py",
+    "source_sha256": "b24144a3b90cfb16c23a511b18de532da76f06278fdd77149e1673dbb6905359",
+    "release_sha256": "fb30138ae8c2909ac78ade9f9754ff682b13957e52790fe417155358d6ce04d4"
+  },
+  {
+    "file": "test_old_full_panto_centroid_ket.py",
+    "source_sha256": "ed1e8c0e5bface41ff31d13ec1819b0d3b574f50829a65d0428b13a8db2fe112",
+    "release_sha256": "ed1e8c0e5bface41ff31d13ec1819b0d3b574f50829a65d0428b13a8db2fe112"
+  },
+  {
+    "file": "train_KEMoGen_old.py",
+    "source_sha256": "f7f473759ce11d82b81d146529afd08d4e2e498577e9e6e40f2fca158d8df626",
+    "release_sha256": "11a79e57a4a020b98888922638fc6c35fb3b7ca7c08d6b78002b88d99af924be"
+  },
+  {
+    "file": "train_old_full.sh",
+    "source_sha256": "5f812210ae6f0e50fcad46241b487be657e4b5b41d0815fa6e9b710af05530bb",
+    "release_sha256": "5f812210ae6f0e50fcad46241b487be657e4b5b41d0815fa6e9b710af05530bb"
+  },
+  {
+    "file": "train_old_null.sh",
+    "source_sha256": "2cfec04570b8722ccbb3ebf58de98d690bd61c876bd81b64f9fbf1f307526bda",
+    "release_sha256": "2cfec04570b8722ccbb3ebf58de98d690bd61c876bd81b64f9fbf1f307526bda"
+  },
+  {
+    "file": "train_old_only_dual_audio.sh",
+    "source_sha256": "e060cdb52cd686ed4de5dbac6b048165b824ac1af8b6bb1ecb77893b0a329fbd",
+    "release_sha256": "e060cdb52cd686ed4de5dbac6b048165b824ac1af8b6bb1ecb77893b0a329fbd"
+  },
+  {
+    "file": "train_old_wo_dual_audio.sh",
+    "source_sha256": "86964369f520ccf7a8651a792c7ae4e897235d6f1409d864930f680fe2ac5fe8",
+    "release_sha256": "86964369f520ccf7a8651a792c7ae4e897235d6f1409d864930f680fe2ac5fe8"
+  },
+  {
+    "file": "train_old_wo_gem.sh",
+    "source_sha256": "92aeba52584e8a000abb099863f9b5b340f9688640fa3e83588843beb19ee91f",
+    "release_sha256": "92aeba52584e8a000abb099863f9b5b340f9688640fa3e83588843beb19ee91f"
+  },
+  {
+    "file": "train_old_wo_ket.sh",
+    "source_sha256": "98fd461ec9628cbb8a49da5ec29303e20a4d1acb783f3bfc5223c42e66af4210",
+    "release_sha256": "98fd461ec9628cbb8a49da5ec29303e20a4d1acb783f3bfc5223c42e66af4210"
+  },
+  {
+    "file": "train_old_wo_lea.sh",
+    "source_sha256": "4ad38a03fc14dc5cb2a6df394794efd7f60e1b152004e2d579759cea35d45160",
+    "release_sha256": "4ad38a03fc14dc5cb2a6df394794efd7f60e1b152004e2d579759cea35d45160"
+  },
+  {
+    "file": "utils/expression_stats.py",
+    "source_sha256": "735c5706de324d71dc8c6d68c53603d67ba67e8771728d6dc825ac9a17ccd038",
+    "release_sha256": "735c5706de324d71dc8c6d68c53603d67ba67e8771728d6dc825ac9a17ccd038"
+  },
+  {
+    "file": "utils/fast_render.py",
+    "source_sha256": "a909c219e5ab096d31056e8ae5aeee5bac438fa9b73a526aabc6a1ca5b541c5b",
+    "release_sha256": "d71c30e48d549854b9ec27b5574067005bcf912d135c767e8d04a80915aeec12"
+  },
+  {
+    "file": "utils/motion_io.py",
+    "source_sha256": "333e1a87cad8668b2a72159b503fbb6f01762bfe349902dc829568d89fbbe08e",
+    "release_sha256": "333e1a87cad8668b2a72159b503fbb6f01762bfe349902dc829568d89fbbe08e"
+  },
+  {
+    "file": "utils/motion_rep_transfer.py",
+    "source_sha256": "2064767350146bfca7fcb0f4ac81328fb8236d9dcc76d3ab7862e1ac32737ab9",
+    "release_sha256": "ddc63ba7d16b47a9b07dc14f75c1438d40fb208f39db17ea1f3d0b6d3ee68dab"
+  },
+  {
+    "file": "utils/npz2pose.py",
+    "source_sha256": "05a99d6a132ca14d12c78a0a304f570d20eb079f989dc5e7571ac9a9e733f0a0",
+    "release_sha256": "05a99d6a132ca14d12c78a0a304f570d20eb079f989dc5e7571ac9a9e733f0a0"
+  },
+  {
+    "file": "utils/panto_ket.py",
+    "source_sha256": "2955c696e4739f2c4e521691ab735d5c214a498f6e7ba07cac8f0fa67ff68eaa",
+    "release_sha256": "2955c696e4739f2c4e521691ab735d5c214a498f6e7ba07cac8f0fa67ff68eaa"
+  },
+  {
+    "file": "utils/rotation_conversions.py",
+    "source_sha256": "0e58b55230c64b63d685d52a36b392d8aa5d0855e90c66c06ce43001275c5643",
+    "release_sha256": "0e58b55230c64b63d685d52a36b392d8aa5d0855e90c66c06ce43001275c5643"
+  },
+  {
+    "file": "visible_npz.py",
+    "source_sha256": "4581a66d0d046c26de728b639ba39464089d85845f6122c0c9eb99167b971d2d",
+    "release_sha256": "76faf36306b4df02f6bdc1e3592f19b72345d2936978cf6d8d68127e875c41d2"
+  }
+]

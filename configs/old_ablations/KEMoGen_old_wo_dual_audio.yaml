@@ -1,0 +1,106 @@
+wandb_project: KEMoGen
+exp_name: KEMoGen_old_wo_dual_audio
+debug: false
+wandb_entity: ''
+wandb_key: ''
+output_dir: ./outputs
+log_period: 1
+seed: 8013
+resume_from_checkpoint: null
+test: false
+ablation:
+  use_ket: true
+  use_lea: true
+  use_gem: true
+  use_dual_audio_encoder: false
+  use_emotion_loss: true
+data:
+  name_pyfile: datasets.beat2
+  class_name: BEAT2DatasetEmoDit
+  train_bs: 64
+  meta_paths:
+  - ./datasets/data_json/BEAT2_train.json
+  test_meta_paths:
+  - ./datasets/data_json/BEAT2_train.json
+  clip_global_dir: ./datasets/clip_embeddings_global_ket/
+  clip_token_dir: ./datasets/clip_embeddings_token_ket/
+  panto_train_global_dir: ./datasets/clip_embeddings_global_ket
+  panto_train_token_dir: ./datasets/clip_embeddings_token_ket
+  panto_metadata: ./datasets/clip_ket_visualization/clip_ket_metadata.csv
+  panto_split_csv: ./BEAT2/beat_english_v2.0.0/train_test_split.csv
+  panto_speaker: '2'
+  panto_train_split: train
+  panto_exclude_split_type: additional
+  expression_norm: false
+  expression_stats_path: ./datasets/expression_stats.npz
+  pose_norm: false
+  audio_sr: 16000
+model:
+  name_pyfile: models.KEMoGen_old
+  class_name: DiT
+  pose_fps: 30
+  motion_f: 256
+  pose_dims: 272
+  pose_rep: smplx
+  audio_rep: wave16k
+  audio_sr: 16000
+  audio_fps: 16000
+  audio_norm: false
+  audio_f: 256
+  speaker_f: 768
+  speaker_dims: 1
+  hidden_size: 768
+  seed_frames: 4
+  pose_length: 250
+  stride: 80
+  test_length: 250
+  motion_dim: 165
+  expression_dim: 100
+  trans_dim: 3
+  foot_dim: 4
+  latent_size: 512
+  emotion_dim: 512
+  dit_num: 12
+  head: 4
+  audio_input_dim: 34112
+  diffusion_steps: 1000
+  joint_mask: null
+  vae_codebook_size: 256
+  text_dim: 512
+  dropout: 0.0
+  text_drop_prob: 0.1
+  use_cfg: true
+  ll: 3
+  lf: 3
+  lu: 3
+  lh: 3
+  cl: 1
+  cf: 0
+  cu: 1
+  ch: 1
+validation:
+  validation_steps: 500
+  test_steps: 10000
+  sample_val_steps: 5000
+  sample_val_start: 50000
+  sample_val_max_sequences: 8
+  ddim_steps: 400
+  ddim_eta: 0.3
+  guidance_scale: 1
+  visualization: false
+  evaluation: false
+  wandb: false
+solver:
+  gradient_accumulation_steps: 1
+  gradient_checkpointing: false
+  max_train_steps: 100000
+  max_grad_norm: 0.99
+  learning_rate: 5.0e-05
+  scale_lr: false
+  lr_warmup_steps: 1000
+  lr_scheduler: cosine
+  use_8bit_adam: false
+  adam_beta1: 0.9
+  adam_beta2: 0.999
+  adam_weight_decay: 0.0
+  adam_epsilon: 1.0e-08

@@ -1,0 +1,3 @@
+# Install in a separate Qwen preprocessing environment. Choose a CUDA-compatible vLLM build.
+vllm
+transformers

@@ -49,6 +49,13 @@
       background: #fff;
     }
     figcaption { margin-top: 10px; color: #555; }
+    .demo-video {
+      display: block;
+      width: 100%;
+      height: auto;
+      border-radius: 12px;
+      background: #f4f7fb;
+    }
     .table-scroll { overflow-x: auto; margin: 24px 0; border: 1px solid #e2e7ed; border-radius: 12px; }
     .table-scroll:focus-visible { outline: 2px solid #1769aa; outline-offset: 3px; }
     table { width: 100%; border-collapse: collapse; font-size: 0.9375rem; font-variant-numeric: tabular-nums; white-space: nowrap; }
@@ -90,6 +97,18 @@
       <img src="assets/task.png" alt="Full-body motion sequences generated from the same speech with different emotion descriptions" width="1957" height="1093">
       <figcaption>Given the same speech input, different KET conditions produce full-body motions with distinct emotion styles.</figcaption>
     </figure>
+
+    <section aria-labelledby="emotion-control">
+      <h2 id="emotion-control">Emotion Control Demo</h2>
+      <p>We hold the neutral speech input, speaker and sampling seed fixed. We select a training-set Kinematic-Aware Emotional Text (KET) representative for sadness, neutrality or happiness, then generate and render each result side by side.</p>
+      <video class="demo-video" controls playsinline preload="metadata"
+             width="1280" height="784" poster="assets/emotion-control-poster.jpg"
+             aria-label="Sadness, neutral baseline, and happiness driven by the same speech">
+        <source src="assets/emotion-control.mp4" type="video/mp4">
+        <a href="assets/emotion-control.mp4">Download the emotion control demo</a>
+      </video>
+      <p class="metric-note">Speech sample from <a href="https://huggingface.co/datasets/H-Liu1997/BEAT2">BEAT2</a>.</p>
+    </section>
 
     <section>
       <h2>Abstract</h2>
